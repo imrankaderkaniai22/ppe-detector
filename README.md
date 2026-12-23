@@ -4,7 +4,9 @@ Upload a photo of a work site. The app marks helmets, vests, gloves, boots and g
 
 ![Two workers. The app finds a helmet and vest on one, and marks the other as no_helmet and no_vest.](sample_result.jpg)
 
-## Run it
+**[Try the online demo](https://imran-ppe-detector.streamlit.app/)**. If it is asleep, press the wake-up button and give it a moment. Don't upload private photos.
+
+## Run it on your computer
 
 ```
 pip install -r requirements.txt
